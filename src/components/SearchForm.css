@@ -1,0 +1,15 @@
+form{
+    padding-top: 130px;
+}
+
+@media (max-width: 1380px){
+    form {
+        padding-top: 111px;
+    }
+}
+
+@media (max-width: 600px){
+    form {
+        padding-top: 150px;
+    }
+}
